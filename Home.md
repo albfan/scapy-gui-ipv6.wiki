@@ -1,4 +1,4 @@
-# summary Brief instructions for program installation and  execution
+Brief instructions for program installation and  execution
 
 ## Installation
 
