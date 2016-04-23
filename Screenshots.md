@@ -13,14 +13,14 @@ Scapy is fairly intelligent in its packet generation abilities and does not requ
 
 You can change fields in the Ethernet Header or manually set the interface for the outgoing packet. Usually Scapy takes care of these settings, so there is no need to change anything here.
 
-http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/Ethernet%20Header.jpg
+![Ethernet Header](images/Ethernet%20Header.jpg)
 
 ----
 
 ## IPv6 Header
 The IPv6 Header needs to be populated with the Destination Address. Scapy uses a suitable Source Address from your system.
 
-http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/IPv6%20Header.jpg
+![IPv6 Header](images/IPv6%20Header.jpg)
 
 ----
 
@@ -28,7 +28,7 @@ http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/IPv6%20Header.jpg
 
 Several IPv6 Extension Headers are supported. You can insert them into the packet in any order you like.
 
-http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/Extension%20Header.jpg
+![Extension Header](images/Extension%20Header.jpg)
 
 ----
 
@@ -36,7 +36,7 @@ http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/Extension%20Header.jpg
 
 The GUI currently supports the creation of ICMP, TCP and UDP packets. You can also leave the packet content empty.
 
-http://scapy-gui-ipv6.googlecode.com/svn/Screenshots/Next%20Header%20TCP.jpg
+![Next Header](images/Next%20Header%20TCP.jpg)
 
 ----
 
