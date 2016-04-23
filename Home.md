@@ -1,4 +1,4 @@
 Scapy gui wiki
 
-[[Installation]]
-[[Screenshots]]
+- [[Installation]]
+- [[Screenshots]]
